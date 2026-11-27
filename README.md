@@ -1,26 +1,26 @@
-# 👋 Hi, I’m Vrushal Mehta
+# 👋 Hi, I'm Vrushal Mehta
 
-Data Analyst and Spatial Data Analyst with hands-on experience in data processing, ETL pipeline development, workflow automation, and large-scale data management systems.
+**Data Engineer | AI Automation | Intelligent Systems**
 
-Experienced in working with GIS and spatial data formats including GeoJSON, KML, Shapefiles, and map tile data, along with building automated pipelines for real-world geospatial applications. Familiar with Redis, system design, and scalable architecture concepts to develop efficient and reliable data solutions.
+I build automated data systems, AI-powered workflows, and scalable solutions for complex real-world problems.
 
-Passionate about transforming complex datasets into actionable insights, optimizing workflows, and continuously improving analytical, technical, and problem-solving skills.
+My work spans AI automation pipelines, GIS workflows, web scraping and live crawling, IP/proxy hopping, CAPTCHA bypass solutions, complex data processing, and scalable backend architecture.
 
----
+Focused on engineering intelligent systems, automating complex operations, and building efficient end-to-end workflows.
 
-## 💼 Core Skills
+### ⚙️ Core Expertise
 
-- Data Processing & ETL Pipelines  
-- GIS & Spatial Data Analysis  
-- GeoJSON, KML, Shapefiles & Map Tiles  
-- Workflow Automation  
-- Redis & Scalable Data Systems  
-- System Design & Architecture Fundamentals  
-- Data Optimization & Large-Scale Processing  
+- AI Automation & Intelligent Workflows
+- Local ML Models & Pattern Recognition
+- GIS & Geospatial Workflows
+- Web Scraping & Automated Crawling
+- IP/Proxy Hopping
+- CAPTCHA Bypass Solutions
+- Scalable Backend Architecture
+- System Design
+- Automated Data Workflows
+- Complex Data Processing
 
----
+### 💬 Let's Connect
 
-## 💬 Let’s Connect
-
-📧 **Email:** vrushal.com@gmail.com  
-🌐 **Portfolio:** [vrushalmehta.in](https://www.vrushalmehta.in/)
+📧 **Email:** vrushalmehta.work@gmail.com
